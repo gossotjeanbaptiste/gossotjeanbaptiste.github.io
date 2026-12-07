@@ -30,7 +30,7 @@ const PROJECTS = [
   { key: 'echoingvoid', date: '07/2026', img: 'echoing_void.webp', repo: 'Echoing_Void', badge: 'personal', tech: ['Java', 'Fabric', 'Gradle', 'Minecraft'] },
   { key: 'mycms', date: '12/2025', img: 'mycms.webp', logo: true, repo: 'MyCMS', badge: 'personal', tech: ['Python', 'Flask', 'JavaScript', 'Git', 'Windows (.msi)'] },
   { key: 'zappy', date: '05/2026', img: 'zappy.webp', repo: 'Zappy', tech: ['C', 'C++', 'Python', 'TCP'] },
-  { key: 'raytracer', date: '04/2026', img: 'raytracer.webp', repo: 'Raytracer', tech: ['C++', 'Multithreading', 'STL'] },
+  { key: 'raytracer', date: '04/2026', img: 'raytracer.webp', video: 'raytracer.mp4', repo: 'Raytracer', tech: ['C++', 'Multithreading', 'STL'] },
   { key: 'arcade', date: '03/2026', img: 'arcade.webp', repo: 'Arcade', tech: ['C++', 'ncurses', 'SDL2', 'raylib'] },
   { key: 'wolf3d', date: '04/2025', img: 'wolf3D.webp', repo: 'Wolf3D', tech: ['C', 'CSFML', 'Raycasting', '3D'] },
   { key: 'organized', date: '11/2024', img: 'organized.webp', repo: 'Organized', tech: ['C', 'Listes chaînées', 'Gestion mémoire'] },
@@ -44,7 +44,10 @@ function renderProjects() {
         <div class="absolute inset-0 grid place-items-center bg-[radial-gradient(circle_at_50%_60%,rgb(79_179_217/0.25),transparent_65%)]">
           <img src="/images/projects/${p.img}" alt="${p.repo}" loading="lazy"
                class="size-28 object-contain drop-shadow-[0_10px_30px_rgb(79_179_217/0.35)] transition-[scale] duration-700 group-hover:scale-110 sm:size-32">
-        </div>` : `
+        </div>` : p.video ? `
+        <video src="/images/projects/${p.video}" poster="/images/projects/${p.img}" aria-label="${p.repo}"
+               muted loop playsinline preload="none"
+               class="project-img project-video absolute -top-[10%] left-0 h-[120%] w-full object-cover transition-[scale] duration-700 group-hover:scale-110"></video>` : `
         <img src="/images/projects/${p.img}" alt="${p.repo}" loading="lazy"
              class="project-img absolute -top-[10%] left-0 h-[120%] w-full object-cover transition-[scale] duration-700 group-hover:scale-110">`}
         <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent"></div>
@@ -508,6 +511,19 @@ function initCompanyLogos() {
   });
 }
 
+/* Vidéos des cartes projets : preload="none", donc rien n'est téléchargé avant
+   que la carte soit à l'écran. Hors écran on met en pause ; avec « réduire les
+   animations », seule l'image (poster) reste affichée. */
+function initProjectVideos() {
+  const videos = $$('.project-video');
+  if (!videos.length || reduceMotion) return;
+  const io = new IntersectionObserver(entries => entries.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting) target.play().catch(() => {});
+    else target.pause();
+  }), { rootMargin: '200px 0px' });
+  videos.forEach(v => io.observe(v));
+}
+
 /* ============================================================
    BOOT
    ============================================================ */
@@ -526,6 +542,7 @@ async function boot() {
   initMarquee();
   initPointerFx();
   initDeviceTilt();
+  initProjectVideos();
   initNavHide();
   initLanguageToggle();
   playIntro();
