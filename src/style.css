@@ -12,11 +12,12 @@
 
 @theme {
   --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
-  --color-ink: #070b10;
-  --color-ink-2: #0d141c;
-  --color-brand: #2f718a;
-  --color-brand-light: #4fb3d9;
-  --color-brand-dark: #2e5766;
+  --color-ink: #12081f;
+  --color-ink-2: #24103d;
+  --color-brand: #a56de2;
+  --color-brand-light: #d6b6f5;
+  --color-brand-mid: #7038a5;
+  --color-brand-dark: #4b1e7a;
   --animate-blob: blob 18s ease-in-out infinite;
   --animate-spin-slow: spin 6s linear infinite;
   --animate-marquee: marquee 30s linear infinite;
@@ -30,7 +31,7 @@
 
 @layer base {
   html { background: var(--color-ink); color-scheme: dark; }
-  body { @apply bg-ink text-slate-200 font-sans antialiased overflow-x-hidden; }
+  body { @apply bg-ink text-[#f3e8ff] font-sans antialiased overflow-x-hidden; }
   p, li { text-wrap: pretty; }
   ::selection { background: var(--color-brand); color: white; }
 }
@@ -65,7 +66,7 @@ html.js .reveal-init { visibility: hidden; }
 
 /* Anneau conique tournant autour de l'avatar */
 .avatar-ring {
-  background: conic-gradient(from 0deg, #4fb3d9, #8a6dff, #ff5f6d, #ffc371, #4fb3d9);
+  background: conic-gradient(from 0deg, #f3e8ff, #d6b6f5, #a56de2, #7038a5, #4b1e7a, #f3e8ff);
 }
 
 /* Carte avec bordure lumineuse qui suit la souris */
@@ -76,7 +77,7 @@ html.js .reveal-init { visibility: hidden; }
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgb(79 179 217 / 0.8), transparent 60%);
+  background: radial-gradient(300px circle at var(--x, 50%) var(--y, 50%), rgb(165 109 226 / 0.8), transparent 60%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;

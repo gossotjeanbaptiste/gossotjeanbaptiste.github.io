@@ -65,12 +65,6 @@
   "exp3.li4": "Preparing orders for delivery",
   "projects.sectionTitle": "What I've built",
   "projects.viewCode": "View code",
-  "project.organized.title": "Organized",
-  "project.organized.text": "A whole factory… inside a linked list. Organized simulates a production line where each step of the assembly line is a node in the list.",
-  "project.organized.li1": "Data structures: linked lists",
-  "project.organized.li2": "Industrial process simulation",
-  "project.organized.li3": "Memory management in C",
-  "project.organized.li4": "Performance optimization",
   "project.wolf3d.title": "Wolf3D",
   "project.wolf3d.text": "Back to 1992. A Wolfenstein 3D clone in C with CSFML, powered by a homemade raycasting engine, coded as a team, to create the illusion of 3D.",
   "project.wolf3d.li1": "Raycasting algorithm",
@@ -142,5 +136,11 @@
   "exp2.li4": "Built MyCMS v1: a Python CMS with a CustomTkinter graphical interface",
   "projects.enableTilt": "Enable 3D effect: tilt your phone",
   "projects.disableTilt": "Disable 3D effect",
-  "projects.enableTiltShort": "Enable 3D effect"
+  "projects.enableTiltShort": "Enable 3D effect",
+  "project.fily.title": "Fily",
+  "project.fily.text": "Convert your files without uploading them. Fily converts images, audio, video, spreadsheets and documents right on your computer, and can also download videos from a link.",
+  "project.fily.li1": "100% local conversions, no file ever leaves the machine",
+  "project.fily.li2": "Real format detected from the content, not the extension",
+  "project.fily.li3": "Video download from a link and Unreal Engine asset extraction",
+  "project.fily.li4": "Windows installer (.msi) with no admin rights and automatic updates"
 }
