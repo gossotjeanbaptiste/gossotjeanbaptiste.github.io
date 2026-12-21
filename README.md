@@ -6,8 +6,8 @@
 
 <p align="center">
   <b>Mon portfolio de développeur, animé au scroll et 100 % statique.</b><br>
-  Parcours, expériences et projets d'un étudiant d'Epitech Nancy<br>
-  qui cherche une alternance d'un an en Lorraine ou dans le Bas-Rhin.
+  Parcours, expériences et projets d'un développeur junior formé à Epitech Nancy<br>
+  qui cherche un poste en informatique en Lorraine ou dans le Bas-Rhin.
 </p>
 
 <p align="center">
