@@ -26,10 +26,10 @@ const BADGES = {
 // Ordre : projets perso puis projets Epitech, chacun du plus récent au plus ancien
 // date : mois de création du dépôt (orgas Epitech pour les projets d'école)
 const PROJECTS = [
-  { key: 'fily', date: '12/2026', img: 'fily.webp', logo: true, repo: 'Fily', badge: 'personal', tech: ['Python', 'Flask', 'ffmpeg', 'yt-dlp', 'Windows (.msi)'] },
-  { key: 'lmagent', date: '11/2026', img: 'lmagent.webp', logo: true, repo: 'LMAgent', badge: 'duo', tech: ['Python', 'Flask', 'LM Studio', 'IA locale'] },
+  { key: 'fily', date: '12/2026', img: 'fily.webp', repo: 'Fily', badge: 'personal', tech: ['Python', 'Flask', 'ffmpeg', 'yt-dlp', 'Windows (.msi)'] },
+  { key: 'lmagent', date: '11/2026', img: 'lmagent.webp', repo: 'LMAgent', badge: 'duo', tech: ['Python', 'Flask', 'LM Studio', 'IA locale'] },
   { key: 'echoingvoid', date: '07/2026', img: 'echoing_void.webp', repo: 'Echoing_Void', badge: 'personal', tech: ['Java', 'Fabric', 'Gradle', 'Minecraft'] },
-  { key: 'mycms', date: '12/2025', img: 'mycms.webp', logo: true, repo: 'MyCMS', badge: 'personal', tech: ['Python', 'Flask', 'JavaScript', 'Git', 'Windows (.msi)'] },
+  { key: 'mycms', date: '12/2025', img: 'mycms.webp', repo: 'MyCMS', badge: 'personal', tech: ['Python', 'Flask', 'JavaScript', 'Git', 'Windows (.msi)'] },
   { key: 'zappy', date: '05/2026', img: 'zappy.webp', repo: 'Zappy', tech: ['C', 'C++', 'Python', 'TCP'] },
   { key: 'raytracer', date: '04/2026', img: 'raytracer.webp', video: 'raytracer.mp4', repo: 'Raytracer', tech: ['C++', 'Multithreading', 'STL'] },
   { key: 'arcade', date: '03/2026', img: 'arcade.webp', repo: 'Arcade', tech: ['C++', 'ncurses', 'SDL2', 'raylib'] },
