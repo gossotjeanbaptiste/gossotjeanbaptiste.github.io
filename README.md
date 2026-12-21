@@ -70,7 +70,7 @@ Le site est alors disponible sur `http://localhost:5173`.
 
 Pour une question, un retour ou une proposition d'alternance, contactez **Jean-Baptiste GOSSOT** :
 
-- E-mail : [gossotjeanbaptiste@gmail.com](mailto:gossotjeanbaptiste@gmail.com) ou [jean-baptiste.gossot@epitech.eu](mailto:jean-baptiste.gossot@epitech.eu)
+- E-mail : [gossotjeanbaptiste@gmail.com](mailto:gossotjeanbaptiste@gmail.com)
 - LinkedIn : [Jean-Baptiste GOSSOT](https://www.linkedin.com/in/jbgossot/)
 - Portfolio : [gossotjeanbaptiste.github.io](https://gossotjeanbaptiste.github.io)
 
